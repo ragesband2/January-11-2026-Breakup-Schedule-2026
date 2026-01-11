@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breakup Schedule 2026</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #ffcc00;
+            text-shadow: 0 0 10px rgba(255, 204, 0, 0.7);
+        }
+
+        .breakup-table {
+            width: 80%;
+            max-width: 800px;
+            border-collapse: collapse;
+            margin-bottom: 40px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .breakup-table th, .breakup-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .breakup-table th {
+            background: rgba(255, 204, 0, 0.2);
+            color: #ffcc00;
+            font-weight: bold;
+        }
+
+        .breakup-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .breakup-table tr:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .speakable {
+            cursor: pointer;
+            color: #ffcc00;
+            font-weight: bold;
+            text-decoration: underline;
+            transition: all 0.3s ease;
+        }
+
+        .speakable:hover {
+            color: #ff9900;
+            text-shadow: 0 0 5px rgba(255, 204, 0, 0.7);
+        }
+
+        .image-gallery {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            width: 80%;
+            margin-bottom: 40px;
+        }
+
+        .image-container {
+            width: 200px;
+            height: 200px;
+            margin: 10px;
+            overflow: hidden;
+            border-radius: 10px;
+            position: relative;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: all 2s ease;
+            filter: hue-rotate(0deg) saturate(100%);
+        }
+
+        .image-container:hover img {
+            filter: hue-rotate(180deg) saturate(150%);
+            box-shadow: 0 0 20px 5px rgba(255, 204, 0, 0.8);
+            transform: scale(1.05);
+        }
+
+        .quote-section {
+            width: 80%;
+            max-width: 800px;
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+        }
+
+        .quote {
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .controls {
+            margin: 20px 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .voice-btn {
+            padding: 10px 20px;
+            background: rgba(255, 204, 0, 0.2);
+            border: 1px solid #ffcc00;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .voice-btn:hover {
+            background: rgba(255, 204, 0, 0.4);
+            box-shadow: 0 0 10px rgba(255, 204, 0, 0.5);
+        }
+
+        .voice-btn.active {
+            background: rgba(255, 204, 0, 0.6);
+            box-shadow: 0 0 15px rgba(255, 204, 0, 0.7);
+        }
+    </style>
+</head>
+<body>
+    <h1>Breakup Schedule 2026</h1>
+
+    <table class="breakup-table">
+        <thead>
+            <tr>
+                <th>Detalye</th>
+                <th>Impormasyon</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Kalusugan ng Relasyon</td>
+                <td><span class="speakable" data-text="Break kami 1 is to 1 2026">Break kami 1 is to 1 2026</span></td>
+            </tr>
+            <tr>
+                <td>Dahilan</td>
+                <td><span class="speakable" data-text="Third party at polygamy">Third party at polygamy</span></td>
+            </tr>
+            <tr>
+                <td>Karanasan</td>
+                <td><span class="speakable" data-text="9 years heartbreak at monogamy">9 years heartbreak at monogamy</span></td>
+            </tr>
+            <tr>
+                <td>Plano</td>
+                <td><span class="speakable" data-text="Mambabae na lang ako, polygamy na kami">Mambabae na lang ako, polygamy na kami</span></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="image-gallery">
+        <div class="image-container">
+            <img src="https://picsum.photos/seed/heartbreak1/200/200.jpg" alt="Heartbreak 1">
+        </div>
+        <div class="image-container">
+            <img src="https://picsum.photos/seed/heartbreak2/200/200.jpg" alt="Heartbreak 2">
+        </div>
+        <div class="image-container">
+            <img src="https://picsum.photos/seed/heartbreak3/200/200.jpg" alt="Heartbreak 3">
+        </div>
+    </div>
+
+    <div class="quote-section">
+        <p class="quote"><span class="speakable" data-text="Masakit ang rejection kaya yung a-z lahatin mo na sa ere">Masakit ang rejection kaya yung a-z lahatin mo na sa ere</span></p>
+        <p class="quote"><span class="speakable" data-text="Matuto ka mangalahati at matuto ka mangalunya">Matuto ka mangalahati at matuto ka mangalunya</span></p>
+        <p class="quote"><span class="speakable" data-text="No marriage since birth tayo, maraming isla basta single sila safe ligawan na sila">No marriage since birth tayo, maraming isla basta single sila safe ligawan na sila</span></p>
+     <p class="quote"><span class="speakable" data-text="Rason kung bakit ayoko na maging loyal sa 1 is to 1 una 9 years heartbreak first monogamy first letter of the alphabet letter a kasi sya lang wala ng iba pa dahil bipolar pangalawang ex ko bisexual.. Ngayon ayoko sa isang babae kapag patay na may third party na dapat yan. Ngayon sa z-axis hindi nagwork angeline to zaira ang huling pag-ibig letter z ayoko na talaga wag ka stick to one mambabae nalang ako… kung kasal ang pag-uusapan wag nalang kaka divorce ko lang sa una pangalawa annulment yung pangatlo is third party love triangle at polygamy… sa break up ayoko nyan matuto ka magtake ng risk kung mahal ako nyan hindi sya makikipagbreak kasi ang break kasalanan yan kasi may bago na darating sa ex natin. Matuto ka mangalahati at matuto ka mangalunya. Masakit ang rejection kaya yung a-z lahatin mo na sa ere!!!!! No marriage since birth tayo maraming isla basta single sila safe ligawan na sila. Para walang break na ex na may third party… polygamy nalang kami!!!!! 
+">Rason kung bakit ayoko na maging loyal sa 1 is to 1 una 9 years heartbreak first monogamy first letter of the alphabet letter a kasi sya lang wala ng iba pa dahil bipolar pangalawang ex ko bisexual.. Ngayon ayoko sa isang babae kapag patay na may third party na dapat yan. Ngayon sa z-axis hindi nagwork angeline to zaira ang huling pag-ibig letter z ayoko na talaga wag ka stick to one mambabae nalang ako… kung kasal ang pag-uusapan wag nalang kaka divorce ko lang sa una pangalawa annulment yung pangatlo is third party love triangle at polygamy… sa break up ayoko nyan matuto ka magtake ng risk kung mahal ako nyan hindi sya makikipagbreak kasi ang break kasalanan yan kasi may bago na darating sa ex natin. Matuto ka mangalahati at matuto ka mangalunya. Masakit ang rejection kaya yung a-z lahatin mo na sa ere!!!!! No marriage since birth tayo maraming isla basta single sila safe ligawan na sila. Para walang break na ex na may third party… polygamy nalang kami!!!!! 
+</span></p>
+    </div>
+
+    <div class="controls">
+        <button class="voice-btn" id="maleVoice">Lalaking Boses</button>
+        <button class="voice-btn" id="femaleVoice">Babaeng Boses</button>
+    </div>
+
+    <script>
+        // Check if browser supports speech synthesis
+        if ('speechSynthesis' in window) {
+            const speakableElements = document.querySelectorAll('.speakable');
+            let selectedVoice = null;
+            let isMaleVoice = true;
+
+            // Get available voices
+            function loadVoices() {
+                const voices = speechSynthesis.getVoices();
+                
+                // Try to find Filipino voices first
+                selectedVoice = voices.find(voice => voice.lang.includes('fil')) || 
+                               voices.find(voice => voice.lang.includes('tl')) || 
+                               voices[0];
+                
+                // Set default voice based on gender
+                updateVoiceSelection();
+            }
+
+            // Update voice selection based on gender
+            function updateVoiceSelection() {
+                const voices = speechSynthesis.getVoices();
+                
+                if (isMaleVoice) {
+                    selectedVoice = voices.find(voice => 
+                        (voice.lang.includes('fil') || voice.lang.includes('tl')) && 
+                        voice.name.toLowerCase().includes('male')
+                    ) || voices.find(voice => 
+                        voice.lang.includes('fil') || voice.lang.includes('tl')
+                    ) || voices.find(voice => 
+                        voice.name.toLowerCase().includes('male')
+                    ) || voices[0];
+                } else {
+                    selectedVoice = voices.find(voice => 
+                        (voice.lang.includes('fil') || voice.lang.includes('tl')) && 
+                        voice.name.toLowerCase().includes('female')
+                    ) || voices.find(voice => 
+                        voice.lang.includes('fil') || voice.lang.includes('tl')
+                    ) || voices.find(voice => 
+                        voice.name.toLowerCase().includes('female')
+                    ) || voices[1] || voices[0];
+                }
+            }
+
+            // Load voices when available
+            if (speechSynthesis.onvoiceschanged !== undefined) {
+                speechSynthesis.onvoiceschanged = loadVoices;
+            }
+            
+            // Initial load
+            loadVoices();
+
+            // Add click event to speakable elements
+            speakableElements.forEach(element => {
+                element.addEventListener('click', function() {
+                    const text = this.getAttribute('data-text');
+                    speakText(text);
+                });
+            });
+
+            // Voice selection buttons
+            document.getElementById('maleVoice').addEventListener('click', function() {
+                isMaleVoice = true;
+                updateVoiceSelection();
+                updateButtonStyles();
+            });
+
+            document.getElementById('femaleVoice').addEventListener('click', function() {
+                isMaleVoice = false;
+                updateVoiceSelection();
+                updateButtonStyles();
+            });
+
+            function updateButtonStyles() {
+                document.getElementById('maleVoice').classList.toggle('active', isMaleVoice);
+                document.getElementById('femaleVoice').classList.toggle('active', !isMaleVoice);
+            }
+
+            // Initialize button styles
+            updateButtonStyles();
+
+            // Function to speak text
+            function speakText(text) {
+                // Cancel any ongoing speech
+                speechSynthesis.cancel();
+                
+                // Create new utterance
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.voice = selectedVoice;
+                utterance.pitch = 1;
+                utterance.rate = 0.9;
+                utterance.volume = 1;
+                
+                // Speak the text
+                speechSynthesis.speak(utterance);
+            }
+        } else {
+            // Fallback for browsers that don't support speech synthesis
+            document.querySelector('.controls').innerHTML = '<p>Ang iyong browser ay hindi suportado ang text-to-speech feature.</p>';
+        }
+    </script>
+</body>
+</html>
